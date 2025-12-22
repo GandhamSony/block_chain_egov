@@ -11,6 +11,8 @@
     "dev-all": "concurrently \"npm run server\" \"npm run dev\""
   },
   "dependencies": {
+    "argon2": "^0.30.3",
+    "express-rate-limit": "^6.8.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/material": "^7.3.6",

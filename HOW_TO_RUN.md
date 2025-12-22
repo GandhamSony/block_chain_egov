@@ -136,4 +136,12 @@ Press `Ctrl + C` in the terminal where the app is running.
 4. **All Details** - See all stored submissions
 5. **Officer Dashboard** - Review all requests (if logged as officer)
 
+---
+
+## 🧹 Clearing Demo Data (Reset)
+
+If you want to reset the demo state (remove all users, requests and auth tokens), sign in as an officer and use the **Demo controls → Clear demo data** button on the Officer Dashboard. The app will clear local storage and reload so you can start fresh.
+
+Note: For demo convenience, the very first officer who logs in will be automatically marked as **verified** so verification flows can be exercised without additional accounts.
+
 Happy coding! 🎉

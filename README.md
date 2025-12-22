@@ -68,6 +68,24 @@ Deployment
 - Serve on static host (Netlify, Vercel) or your server.
 - Configure environment variables for API URL and contract address.
 
+Run & test (quick)
+- Start dev server: `npm run dev` or use `start.ps1` / `start.bat` on Windows
+- Visit `http://localhost:5175` (Vite may auto-pick another port if 5175 is busy)
+- Try both roles:
+  - Citizen: submit a request and check the Status page
+  - Officer: review requests on the Officer Dashboard and Approve/Reject
+- To reset the demo data (users, requests, and local auth), sign in as an officer and use the **Demo controls → Clear demo data** button on the Officer Dashboard; the app will clear localStorage and reload.
+
+Security & auth notes
+- Password policy: registration enforces a password policy (8-12 chars, upper/lower, number, special char). Frontend provides immediate feedback and backend enforces the policy.
+- Passwords are hashed with Argon2 on the server. Existing demo accounts will be transparently upgraded to hashed passwords on successful login.
+- Rate limiting is enabled on auth endpoints to help prevent brute-force attempts.
+
+Documents & previews (demo)
+- When submitting a request you can upload a document (PNG/JPG/PDF). For the demo the app stores an in-memory object URL so officers can preview documents inline.
+- Verified officers can preview documents via the Officer Dashboard; unverified officers see redacted values until verified.
+
+
 ---
 
 Starter files (React, JS). Drop into `src/` in a Vite React app. Update API_BASE and contract constants as needed.
